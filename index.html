@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Supply Request Portal</title>
+
+<style>
+  body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f4f6f9;
+    margin: 0;
+  }
+
+  .header {
+    background: #1f3a5f;
+    color: white;
+    padding: 20px;
+    text-align: center;
+  }
+
+  .container {
+    max-width: 700px;
+    background: white;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  }
+
+  h2 {
+    margin-top: 0;
+  }
+
+  label {
+    font-weight: 600;
+    display: block;
+    margin-top: 15px;
+  }
+
+  input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+  }
+
+  .row {
+    display: flex;
+    gap: 10px;
+  }
+
+  .row div {
+    flex: 1;
+  }
+
+  button {
+    margin-top: 20px;
+    width: 100%;
+    padding: 12px;
+    background: #0078D4;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+  }
+
+  button:hover {
+    background: #005fa3;
+  }
+
+  .footer {
+    text-align: center;
+    font-size: 12px;
+    color: gray;
+    margin-top: 20px;
+  }
+</style>
+</head>
+
+<body>
+
+<div class="header">
+  <h1>🏢 Allegiant Final Mile/ Diverse Logistics</h1>
+  <p>Supply Request Portal</p>
+</div>
+
+<div class="container">
+  <h2>Submit a Request</h2>
+
+  <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+
+    <div class="row">
+      <div>
+        <label>Name</label>
+        <input type="text" name="name" required>
+      </div>
+      <div>
+        <label>Email</label>
+        <input type="email" name="email" required>
+      </div>
+    </div>
+
+    <label>Location / Department</label>
+    <input type="text" name="location">
+
+    <label>Urgency</label>
+    <select name="urgency">
+      <option>Low</option>
+      <option>Medium</option>
+      <option>High</option>
+      <option>Critical</option>
+    </select>
+
+    <label>Item Link (optional)</label>
+    <input type="url" name="link">
+
+    <label>Request Details</label>
+    <textarea name="details" rows="5"></textarea>
+
+    <button type="submit">Submit Request</button>
+
+  </form>
+
+  <div class="footer">
+    Internal Use Only • Supply Chain Team
+  </div>
+</div>
+
+</body>
+</html>
